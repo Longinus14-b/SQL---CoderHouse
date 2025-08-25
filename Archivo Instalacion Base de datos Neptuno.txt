@@ -1,0 +1,10 @@
+Para instalar correctamente la base de datos de Neptuno se debe instalar de manera ordena.
+
+1- Abrir "01 Neptuno - Esquema y Tablas" y ejecutar script.
+2- Importar de manera ordenada los 13 archivos csv.
+3- Abrir "03 Neptuno - Vistas" y ejecutar script.
+4- Abrir "04 Neptuno - Funciones"  y ejecutar script.
+5- Abrir "05 Neptuno - Procedimiento" y ejecutar script.
+6- Abrir "06 Neptuno - Triggers" y ejecutar script.
+7- Abrir "07 Neptuno - DCL"  y ejecutar script.
+8- Ejecutar si es necesario "08 Neptuno - Backup"
